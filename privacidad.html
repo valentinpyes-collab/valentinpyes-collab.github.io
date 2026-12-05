@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidad — Plataforma Construcción</title>
+  <meta name="description" content="Política de privacidad y protección de datos personales de la aplicación Android Plataforma Construcción (com.plataformaconstruccion.app)." />
+  <style>
+    :root {
+      --navy: #081933;
+      --accent: #ffcd28;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --border: #d5dde8;
+      --text: #0f172a;
+      --muted: #475569;
+      --link: #12488f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+    }
+    .topbar {
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 4px solid var(--accent);
+    }
+    .topbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 18px 16px 14px;
+    }
+    .topbar h1 { margin: 0; font-size: clamp(1.2rem, 4.2vw, 1.55rem); }
+    .topbar p { margin: 4px 0 0; color: #dbe6f5; font-size: 0.9rem; }
+    .nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.11);
+    }
+    .nav a[aria-current="page"] { background: var(--accent); color: var(--navy); }
+    main { max-width: 820px; margin: 0 auto; padding: 18px 16px 36px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(8, 25, 51, 0.05);
+    }
+    h2 { margin: 0 0 10px; font-size: 1.1rem; color: var(--navy); }
+    h3 { margin: 14px 0 6px; font-size: 0.98rem; color: #163a6b; }
+    p { margin: 0 0 10px; }
+    ul { margin: 0 0 10px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--link); font-weight: 700; }
+    code {
+      background: #edf2f7;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      word-break: break-all;
+    }
+    .info-box {
+      background: #eef5ff;
+      border: 1px solid #bfd6f6;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      font-size: 0.92rem;
+    }
+    .table-wrap { overflow-x: auto; margin: 10px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      min-width: 520px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f5fb; color: var(--navy); font-weight: 800; }
+    footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 16px 28px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1>Política de Privacidad</h1>
+      <p>Plataforma Construcción (Construcción · <code>com.plataformaconstruccion.app</code>)</p>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="./index.html">Inicio</a>
+        <a href="./privacidad.html" aria-current="page">Privacidad</a>
+        <a href="./condiciones.html">Condiciones</a>
+        <a href="./eliminar-cuenta.html">Eliminar cuenta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Responsable del tratamiento</h2>
+      <ul>
+        <li><strong>Titular / Responsable:</strong> Valentín Rodríguez Prieto (persona física).</li>
+        <li><strong>País:</strong> España.</li>
+        <li><strong>Aplicación afectada:</strong> Plataforma Construcción (visible en Android como <strong>Construcción</strong>, paquete <code>com.plataformaconstruccion.app</code>).</li>
+        <li><strong>Correo oficial de contacto y ejercicio de derechos:</strong> <a href="mailto:plataformaconstruccionapp@gmail.com">plataformaconstruccionapp@gmail.com</a>.</li>
+      </ul>
+      <p style="font-size:0.88rem;color:var(--muted);margin-bottom:0;">
+        Normativa de referencia: Reglamento (UE) 2016/679 (RGPD), Ley Orgánica 3/2018 (LOPDGDD) y normativa española aplicable a servicios de la sociedad de la información. Última actualización documental: diciembre de 2026.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Estado real de los servicios y datos tratados</h2>
+      <div class="info-box">
+        <strong>Transparencia técnica sobre el estado actual:</strong> la aplicación incluye la arquitectura necesaria para conectarse con <strong>Supabase</strong> (cuentas, sincronización y mensajería entre dispositivos) y <strong>Firebase Cloud Messaging</strong> (notificaciones push), pero dichos servicios externos todavía no están conectados en producción. Mientras no se conecten, los perfiles, ofertas y mensajes creados por el usuario se guardan únicamente de forma local en su dispositivo.
+      </div>
+      <p>Bajo el principio de minimización de datos, <strong>Plataforma Construcción nunca solicita</strong> DNI, NIE, pasaporte, fecha de nacimiento, currículum vitae, historial laboral ni datos bancarios de los usuarios.</p>
+      <p>Según las acciones que realice voluntariamente el usuario, pueden tratarse las siguientes categorías de datos:</p>
+      <ul>
+        <li><strong>Datos de perfil profesional (voluntarios):</strong> alias o nombre visible, oficio principal, especialidades, modalidad (jornal o destajo), disponibilidad, tipo de trabajador o tamaño de cuadrilla y, en el caso de empresas o encargados, nombre comercial, persona de contacto, descripción o fotografía/logotipo opcional.</li>
+        <li><strong>Ubicación aproximada (sin GPS exacto en segundo plano):</strong> comunidad autónoma, provincia y municipio oficial del INE seleccionados por el usuario para filtrar ofertas, trabajadores, empresas o chats públicos. En chat privado, el usuario puede compartir voluntariamente la dirección aproximada de una obra.</li>
+        <li><strong>Teléfono de contacto (opcional y protegido):</strong> solo es visible para otros usuarios si su titular lo autoriza expresamente.</li>
+        <li><strong>Datos de acceso (cuando se active el servidor conectado):</strong> correo electrónico utilizado para iniciar sesión sin contraseña mediante código de un solo uso (OTP).</li>
+        <li><strong>Comunicaciones, seguridad y preferencias:</strong> mensajes enviados en chats públicos por zona y chats privados, fotografías adjuntas enviadas voluntariamente en chat privado, denuncias, bloqueos, idioma elegido y preferencias de notificaciones.</li>
+        <li><strong>Datos técnicos y publicitarios de Google AdMob / UMP:</strong> identificadores de publicidad del dispositivo, dirección IP e información técnica necesaria para mostrar banners publicitarios y registrar el estado de consentimiento conforme a la decisión del usuario.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Finalidades y bases jurídicas del tratamiento</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Finalidad del tratamiento</th>
+              <th>Base jurídica (Art. 6 RGPD)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Crear y gestionar el perfil de trabajador, cuadrilla, empresa o encargado, publicar ofertas y permitir el contacto mediante chats públicos por zona y chats privados.</td>
+              <td><strong>Ejecución del servicio solicitado por el usuario</strong> (art. 6.1.b RGPD).</td>
+            </tr>
+            <tr>
+              <td>Autenticación mediante correo electrónico y código de acceso (OTP) y sincronización de sesión cuando el backend esté conectado.</td>
+              <td><strong>Ejecución del servicio</strong> (art. 6.1.b RGPD).</td>
+            </tr>
+            <tr>
+              <td>Mostrar datos opcionales (teléfono autorizado, fotografía de perfil, logotipo o ubicación aproximada de obra en chat privado).</td>
+              <td><strong>Consentimiento explícito del usuario</strong> (art. 6.1.a RGPD), revocable en cualquier momento editando el perfil.</td>
+            </tr>
+            <tr>
+              <td>Mostrar publicidad mediante banners discretos de Google AdMob y recabar/gestionar el consentimiento publicitario en EEE/España mediante Google UMP.</td>
+              <td><strong>Consentimiento del usuario</strong> (art. 6.1.a RGPD y normativa sobre almacenamiento/acceso en dispositivo) gestionado mediante Google UMP; rechazarlo no impide usar la aplicación.</td>
+            </tr>
+            <tr>
+              <td>Enviar notificaciones push operativas (mensajes privados, respuestas de empresas, ofertas relevantes y avisos de cuenta) cuando Firebase FCM esté conectado y el usuario lo active. Nunca se envían notificaciones publicitarias.</td>
+              <td><strong>Consentimiento del usuario</strong> (art. 6.1.a RGPD), configurable desde <em>Configuración → Notificaciones</em> y desde los ajustes del sistema Android.</td>
+            </tr>
+            <tr>
+              <td>Prevenir spam, fraude, suplantación o abusos, tramitar denuncias, aplicar bloqueos y moderar contenidos generados por usuarios.</td>
+              <td><strong>Interés legítimo</strong> en garantizar la seguridad de la plataforma y de los usuarios (art. 6.1.f RGPD) y <strong>cumplimiento de obligaciones legales</strong> (art. 6.1.c RGPD).</td>
+            </tr>
+            <tr>
+              <td>Atender solicitudes de ejercicio de derechos de protección de datos, exportación de datos personales y eliminación de cuentas.</td>
+              <td><strong>Cumplimiento de obligaciones legales</strong> aplicables al responsable (art. 6.1.c RGPD).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Servicios tecnológicos integrados y funcionamiento real</h2>
+      <ul>
+        <li>
+          <strong>Google AdMob y Google UMP (User Messaging Platform):</strong> la aplicación integra el SDK oficial de Google AdMob únicamente para mostrar pequeños banners adaptativos en la pantalla principal y en la búsqueda de empleo. Nunca se muestran anuncios en chats públicos, chats privados, registro, configuración, privacidad ni edición de perfiles, ni se utilizan anuncios intersticiales o a pantalla completa. Durante la fase actual de pruebas técnicas, la versión de prueba utiliza anuncios oficiales de prueba de Google; la publicidad comercial solo se activará cuando se completen los requisitos de Google Play, AdMob y el mensaje de consentimiento UMP. El usuario puede revisar o cambiar sus preferencias en cualquier momento en <em>Configuración → Preferencias publicitarias</em>.
+        </li>
+        <li>
+          <strong>Supabase (pendiente de conexión en producción):</strong> solución prevista y preparada técnicamente (con políticas de seguridad por fila —RLS— y almacenamiento privado de adjuntos) para gestionar cuentas OTP, perfiles, ofertas, chats en tiempo real, bloqueos, denuncias y exportación/supresión en servidor cuando el titular active el proyecto. Actualmente no recibe datos personales desde la versión local de prueba.
+        </li>
+        <li>
+          <strong>Firebase Cloud Messaging — FCM (pendiente de conexión en producción):</strong> solución prevista y preparada técnicamente para entregar avisos operativos opcionales en Android. Actualmente no está conectada en producción ni recibe tokens de dispositivo hasta que el titular configure su proyecto Firebase.
+        </li>
+        <li>
+          <strong>Google ML Kit (traducción local en el dispositivo):</strong> la traducción de mensajes y ofertas entre los 8 idiomas admitidos se ejecuta íntegramente en el propio teléfono del usuario mediante modelos locales descargados solo bajo confirmación previa. Los textos traducidos no se envían a servidores externos de traducción.
+        </li>
+        <li>
+          <strong>Ofertas externas de Internet:</strong> el apartado secundario y voluntario <em>Ofertas de Internet</em> enlaza a páginas de terceros ajenas a Plataforma Construcción. Al abrir un enlace externo, el tratamiento de datos se rige por la política de privacidad del portal de destino.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Plazos de conservación de los datos</h2>
+      <ul>
+        <li><strong>Datos almacenados localmente en el dispositivo:</strong> permanecen en el teléfono mientras el usuario no elimine su perfil desde <em>Configuración → Privacidad y seguridad</em> ni borre los datos o desinstale la aplicación.</li>
+        <li><strong>Datos de cuenta, perfiles, ofertas y chats (cuando el servidor esté conectado):</strong> se conservarán mientras la cuenta permanezca activa y sea necesaria para prestar el servicio, hasta que el usuario solicite su supresión.</li>
+        <li><strong>Registros de denuncias, moderación o cumplimiento legal:</strong> tras la baja de una cuenta, únicamente podrán conservarse bloqueados los datos estrictamente necesarios durante los plazos de prescripción legal aplicables en España para atender posibles responsabilidades legales o requerimientos de autoridades competentes.</li>
+        <li><strong>Preferencias de consentimiento y datos tratados por Google AdMob / UMP:</strong> conforme a los plazos y políticas de retención publicados por Google en su <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Política de Privacidad</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Destinatarios y transferencias internacionales</h2>
+      <p>No vendemos datos personales a terceros ni cedemos teléfonos o correos a empresas anunciantes.</p>
+      <ul>
+        <li><strong>Otros usuarios de la aplicación:</strong> únicamente verán la información que el propio usuario decida publicar en su perfil, ofertas o mensajes, manteniendo ocultos el correo de acceso y cualquier teléfono no autorizado.</li>
+        <li><strong>Proveedores tecnológicos (encargados o corresponsables según el servicio):</strong> Google Ireland Limited / Google LLC (Google AdMob, Google UMP y, cuando se active, Firebase Cloud Messaging) y Supabase Inc. (cuando se active el servicio de backend).</li>
+        <li><strong>Transferencias internacionales:</strong> el uso de servicios de Google y, en su momento, de Supabase puede implicar transferencias internacionales de datos fuera del Espacio Económico Europeo (en particular a Estados Unidos). Cuando dichas transferencias tengan lugar, se amparan en decisiones de adecuación vigentes (como el Marco de Privacidad de Datos UE-EE. UU. para entidades certificadas) o en las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea, junto con medidas técnicas de seguridad (cifrado en tránsito y control de acceso).</li>
+        <li><strong>Autoridades públicas y judiciales:</strong> únicamente cuando exista obligación legal.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Derechos de los usuarios y reclamación ante la AEPD</h2>
+      <p>Cualquier usuario puede ejercer de forma gratuita los siguientes derechos previstos en el RGPD y la LOPDGDD:</p>
+      <ul>
+        <li><strong>Acceso:</strong> conocer qué datos personales se están tratando.</li>
+        <li><strong>Rectificación:</strong> corregir datos inexactos o incompletos (también directamente desde <em>Configuración → Editar perfil</em>).</li>
+        <li><strong>Supresión («derecho al olvido»):</strong> eliminar su cuenta y datos asociados (ver <a href="./eliminar-cuenta.html">procedimiento de eliminación de cuenta</a>).</li>
+        <li><strong>Oposición:</strong> oponerse a tratamientos basados en interés legítimo o a publicidad personalizada.</li>
+        <li><strong>Limitación del tratamiento:</strong> solicitar la suspensión temporal del tratamiento en los supuestos legales.</li>
+        <li><strong>Portabilidad:</strong> obtener una copia estructurada y legible por máquina de sus propios datos personales mediante el botón <em>«Descargar mis datos personales»</em> en <em>Configuración → Privacidad y seguridad</em> o solicitándola por correo electrónico.</li>
+        <li><strong>Retirada del consentimiento:</strong> retirar en cualquier momento el consentimiento otorgado sin que ello afecte a la licitud del tratamiento previo ni impida el uso básico de la aplicación.</li>
+      </ul>
+      <p>
+        <strong>Cómo ejercer tus derechos:</strong> envía tu solicitud a
+        <a href="mailto:plataformaconstruccionapp@gmail.com">plataformaconstruccionapp@gmail.com</a>
+        indicando el derecho que deseas ejercer y el correo o alias asociado a tu perfil. Las solicitudes se atienden en el plazo legal máximo de un mes (prorrogable conforme al art. 12.3 RGPD en casos complejos).
+      </p>
+      <p>
+        <strong>Derecho de reclamación ante la autoridad de control:</strong> si consideras que el tratamiento de tus datos no se ajusta a la normativa vigente o no has obtenido respuesta satisfactoria, tienes derecho a presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong> a través de su sede electrónica oficial en
+        <a href="https://www.aepd.es" rel="noopener noreferrer" target="_blank">https://www.aepd.es</a>
+        (C/ Jorge Juan, 6, 28001 Madrid, España).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Menores de edad y cambios en esta política</h2>
+      <p>
+        Plataforma Construcción es una herramienta de carácter profesional dirigida a mayores de edad vinculados al sector de la construcción. No recopilamos conscientemente datos de menores de edad; si el titular detecta una cuenta creada por un menor, procederá a su supresión tras verificación.
+      </p>
+      <p style="margin-bottom:0;">
+        Esta Política de Privacidad podrá actualizarse cuando se conecten los servicios en nube (Supabase / Firebase), se active la publicidad comercial de AdMob o cambie la normativa aplicable. La versión vigente estará siempre accesible públicamente en esta dirección.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Responsable: Valentín Rodríguez Prieto (España) ·
+    <a href="mailto:plataformaconstruccionapp@gmail.com">plataformaconstruccionapp@gmail.com</a> ·
+    <a href="./index.html">Inicio</a> ·
+    <a href="./condiciones.html">Condiciones</a> ·
+    <a href="./eliminar-cuenta.html">Eliminar cuenta</a>
+  </footer>
+</body>
+</html>

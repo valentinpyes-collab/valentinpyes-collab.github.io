@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plataforma Construcción — Información oficial y documentación legal</title>
+  <meta name="description" content="Sitio informativo y documentación legal oficial de la aplicación Android Plataforma Construcción (Construcción)." />
+  <style>
+    :root {
+      --navy: #081933;
+      --navy-mid: #113466;
+      --accent: #ffcd28;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --border: #d5dde8;
+      --text: #0f172a;
+      --muted: #475569;
+      --link: #12488f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .topbar {
+      background: var(--navy);
+      color: #ffffff;
+      border-bottom: 4px solid var(--accent);
+    }
+    .topbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 20px 16px 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: var(--navy);
+      font-weight: 900;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.25rem, 4.5vw, 1.6rem);
+      letter-spacing: 0.01em;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: #dbe6f5;
+      font-size: 0.95rem;
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.11);
+    }
+    .nav a[aria-current="page"] {
+      background: var(--accent);
+      color: var(--navy);
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 18px 16px 36px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(8, 25, 51, 0.05);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--navy);
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--link); font-weight: 700; }
+    .doc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .doc-link {
+      display: block;
+      padding: 13px 14px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      text-decoration: none;
+      background: #f8fbff;
+      color: var(--navy);
+    }
+    .doc-link strong { display: block; margin-bottom: 3px; font-size: 0.96rem; }
+    .doc-link span { display: block; font-size: 0.83rem; font-weight: 400; color: var(--muted); }
+    .doc-link:hover { border-color: var(--navy-mid); background: #eef5ff; }
+    code {
+      background: #edf2f7;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      word-break: break-all;
+    }
+    footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 16px 28px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">PC</span>
+        <h1>PLATAFORMA CONSTRUCCIÓN</h1>
+      </div>
+      <p class="subtitle">
+        Aplicación Android para conectar directamente a trabajadores, cuadrillas, encargados y empresas del sector de la construcción en España.
+      </p>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="./index.html" aria-current="page">Inicio</a>
+        <a href="./privacidad.html">Privacidad</a>
+        <a href="./condiciones.html">Condiciones</a>
+        <a href="./eliminar-cuenta.html">Eliminar cuenta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Datos oficiales de la aplicación y del titular</h2>
+      <ul>
+        <li><strong>Aplicación:</strong> Plataforma Construcción (nombre en el lanzador Android: <strong>Construcción</strong>)</li>
+        <li><strong>Paquete Android:</strong> <code>com.plataformaconstruccion.app</code></li>
+        <li><strong>Titular:</strong> Valentín Rodríguez Prieto (persona física, España)</li>
+        <li><strong>Correo electrónico oficial:</strong> <a href="mailto:plataformaconstruccionapp@gmail.com">plataformaconstruccionapp@gmail.com</a></li>
+        <li><strong>Condiciones económicas actuales:</strong> acceso gratuito para trabajadores y cuadrillas, y gratuito para empresas y encargados durante el lanzamiento (sin suscripciones empresariales activas).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Principios de funcionamiento</h2>
+      <ul>
+        <li><strong>Datos mínimos:</strong> no se solicita DNI, NIE, pasaporte, edad, currículum ni historial laboral.</li>
+        <li><strong>Cobertura geográfica oficial:</strong> selección jerárquica por país, comunidad autónoma, provincia y los 8.132 municipios oficiales del INE en España, sin recopilación de ubicación GPS exacta en segundo plano.</li>
+        <li><strong>Traducción en el dispositivo:</strong> soporte en 8 idiomas (español, rumano, árabe con soporte RTL, portugués, inglés, ucraniano, búlgaro y ruso) y traducción local mediante Google ML Kit sin enviar mensajes a servidores externos de traducción.</li>
+        <li><strong>Seguridad y control del usuario:</strong> herramientas accesibles para denunciar, bloquear usuarios, descargar una copia de los datos personales y eliminar la cuenta.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Documentación legal y recursos públicos</h2>
+      <div class="doc-grid">
+        <a class="doc-link" href="./privacidad.html">
+          <strong>Política de privacidad</strong>
+          <span>Finalidades, bases jurídicas, conservación, servicios externos, derechos RGPD y reclamación ante la AEPD.</span>
+        </a>
+        <a class="doc-link" href="./condiciones.html">
+          <strong>Condiciones de utilización</strong>
+          <span>Reglas de uso, modelo gratuito de lanzamiento, ofertas externas y moderación de contenidos.</span>
+        </a>
+        <a class="doc-link" href="./eliminar-cuenta.html">
+          <strong>Eliminación de cuenta y datos</strong>
+          <span>Cómo eliminar tu cuenta desde la aplicación Android o mediante solicitud al correo oficial.</span>
+        </a>
+        <a class="doc-link" href="./app-ads.txt">
+          <strong>Archivo app-ads.txt</strong>
+          <span>Declaración de vendedores autorizados para Google AdMob.</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Titular: Valentín Rodríguez Prieto (España) · Contacto:
+    <a href="mailto:plataformaconstruccionapp@gmail.com">plataformaconstruccionapp@gmail.com</a>
+  </footer>
+</body>
+</html>
